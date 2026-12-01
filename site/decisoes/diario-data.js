@@ -3300,6 +3300,8 @@
   ];
 
   var CNJ_DATA = [
+    { edicao: 18, ano: 2026, data: "2026-11-30", sumula: null, link: "https://atos.cnj.jus.br/files/original213834202611306b0decdab6b9a.pdf" },
+    { edicao: 17, ano: 2026, data: "2026-11-27", sumula: null, link: "https://atos.cnj.jus.br/files/original134109202611276b098875b2a25.pdf" },
     { edicao: 16, ano: 2026, data: "2026-11-09", sumula: null, link: "https://atos.cnj.jus.br/files/original225705202611096af24fc197d8d.pdf" },
     { edicao: 15, ano: 2026, data: "2026-10-29", sumula: null, link: "https://atos.cnj.jus.br/files/original224649202610296ae3ccd9e4356.pdf" },
     { edicao: 14, ano: 2026, data: "2026-10-13", sumula: null, link: "https://atos.cnj.jus.br/files/original193459202610136ace87e350d8d.pdf" },
