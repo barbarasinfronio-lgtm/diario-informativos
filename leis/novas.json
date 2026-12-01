@@ -1,8 +1,19 @@
 {
- "atualizado": "2026-11-29",
+ "atualizado": "2026-11-30",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
- "ignoradas": 31,
+ "ignoradas": 33,
  "leis": [
+  {
+   "chave": "lei-15556-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.556/2026",
+   "pedido": "Lei 15.556/2026",
+   "data": "2026-11-27",
+   "ementa": "Autoriza a criação da campanha nacional permanente Recrutando Anjos, com o objetivo de promover medidas para a prevenção da Obstrução de Vias Aéreas por Corpo Estranho (Ovace) e a prestação de primeiros socorros nos casos de sua ocorrência; e altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), a fim de determinar o desenvolvimento de ações educativas para a prevenção de acidentes na primeira infância.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15556.htm",
+   "noAcervo": false,
+   "visto": "2026-11-30"
+  },
   {
    "chave": "lei-15555-2026",
    "tipo": "LEI",
