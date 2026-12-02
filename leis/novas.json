@@ -1,8 +1,19 @@
 {
- "atualizado": "2026-11-30",
+ "atualizado": "2026-12-02",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
- "ignoradas": 33,
+ "ignoradas": 35,
  "leis": [
+  {
+   "chave": "lei-15559-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.559/2026",
+   "pedido": "Lei 15.559/2026",
+   "data": "2026-11-30",
+   "ementa": "Altera a Lei nº 14.826, de 20 de março de 2024, para incluir entre as ações destinadas à promoção da parentalidade positiva a realização de cursos, de campanhas e de palestras embasados em evidências científicas.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15559.htm",
+   "noAcervo": false,
+   "visto": "2026-12-02"
+  },
   {
    "chave": "lei-15556-2026",
    "tipo": "LEI",
