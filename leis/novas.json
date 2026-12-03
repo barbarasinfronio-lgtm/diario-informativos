@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-02",
+ "atualizado": "2026-12-03",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
- "ignoradas": 35,
+ "ignoradas": 34,
  "leis": [
   {
    "chave": "lei-15559-2026",
@@ -539,28 +539,6 @@
    "data": "2026-08-05",
    "ementa": "Altera a Lei nº 13.703, de 8 de agosto de 2018, para dispor sobre a obrigatoriedade de cadastramento da operação de transporte e a geração do Código Identificador da Operação de Transporte (CIOT) e sobre medidas administrativas para o cumprimento da Política Nacional de Pisos Mínimos do Transporte Rodoviário de Cargas, a Lei nº 10.666, de 8 de maio de 2003, a Lei nº 11.442, de 5 de janeiro de 2007, a Lei nº 13.103, de 2 de março de 2015, e a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro); e dá outras providências.",
    "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15485.htm",
-   "noAcervo": false,
-   "visto": "2026-10-21"
-  },
-  {
-   "chave": "lei-15484-2026",
-   "tipo": "LEI",
-   "numero": "Lei nº 15.484/2026",
-   "pedido": "Lei 15.484/2026",
-   "data": "2026-08-04",
-   "ementa": "Regulamenta o regime de relevância das questões de direito federal infraconstitucional para admissão dos recursos especiais no Superior Tribunal de Justiça e altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15484.htm",
-   "noAcervo": false,
-   "visto": "2026-10-21"
-  },
-  {
-   "chave": "lei-15482-2026",
-   "tipo": "LEI",
-   "numero": "Lei nº 15.482/2026",
-   "pedido": "Lei 15.482/2026",
-   "data": "2026-08-04",
-   "ementa": "Cria a Rota Turística do Vale da Felicidade, no Estado do Rio Grande do Sul.",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15482.htm",
    "noAcervo": false,
    "visto": "2026-10-21"
   }
