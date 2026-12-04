@@ -1,8 +1,41 @@
 {
- "atualizado": "2026-12-03",
+ "atualizado": "2026-12-04",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
- "ignoradas": 34,
+ "ignoradas": 36,
  "leis": [
+  {
+   "chave": "lei-15566-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.566/2026",
+   "pedido": "Lei 15.566/2026",
+   "data": "2026-12-03",
+   "ementa": "Altera a Lei nº 11.265, de 3 de janeiro de 2006, para proibir a comercialização e a oferta de mamadeiras, bicos e chupetas que contenham bisfenol-A (4,4'-isopropilidenodifenol) em sua composição.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15566.htm",
+   "noAcervo": false,
+   "visto": "2026-12-04"
+  },
+  {
+   "chave": "lei-15565-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.565/2026",
+   "pedido": "Lei 15.565/2026",
+   "data": "2026-12-03",
+   "ementa": "Altera o art. 67 da Lei nº 15.421, de 1º de junho de 2026, para dispor sobre o ajuste dos calendários escolares em razão da realização da Copa do Mundo Feminina da FIFA 2027, observadas as normas gerais de organização da educação básica.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15565.htm",
+   "noAcervo": false,
+   "visto": "2026-12-04"
+  },
+  {
+   "chave": "lei-15563-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.563/2026",
+   "pedido": "Lei 15.563/2026",
+   "data": "2026-12-02",
+   "ementa": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013; altera o disciplinamento da vantagem; altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os arts. 52 a 54 da referida Lei; regulamenta o processo de enquadramento dos servidores dos ex-Territórios; amplia o escopo do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização (Fundaf); disciplina a gestão dos cargos de engenheiro, arquiteto, economista, estatístico e geólogo; estabelece a exigência de nível superior para ingresso no cargo de Técnico do Banco Central do Brasil; e transforma cargos efetivos vagos.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15563.htm",
+   "noAcervo": false,
+   "visto": "2026-12-04"
+  },
   {
    "chave": "lei-15559-2026",
    "tipo": "LEI",
@@ -528,17 +561,6 @@
    "data": "2026-08-06",
    "ementa": "Altera a Lei Complementar nº 141, de 13 de janeiro de 2012, para permitir que o serviço de atendimento pré-hospitalar dos corpos de bombeiros militares dos Estados e do Distrito Federal perceba emendas parlamentares destinadas às ações e serviços públicos de saúde.",
    "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp234.htm",
-   "noAcervo": false,
-   "visto": "2026-10-21"
-  },
-  {
-   "chave": "lei-15485-2026",
-   "tipo": "LEI",
-   "numero": "Lei nº 15.485/2026",
-   "pedido": "Lei 15.485/2026",
-   "data": "2026-08-05",
-   "ementa": "Altera a Lei nº 13.703, de 8 de agosto de 2018, para dispor sobre a obrigatoriedade de cadastramento da operação de transporte e a geração do Código Identificador da Operação de Transporte (CIOT) e sobre medidas administrativas para o cumprimento da Política Nacional de Pisos Mínimos do Transporte Rodoviário de Cargas, a Lei nº 10.666, de 8 de maio de 2003, a Lei nº 11.442, de 5 de janeiro de 2007, a Lei nº 13.103, de 2 de março de 2015, e a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro); e dá outras providências.",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15485.htm",
    "noAcervo": false,
    "visto": "2026-10-21"
   }
