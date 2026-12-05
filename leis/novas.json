@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04",
+ "atualizado": "2026-12-05",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
  "ignoradas": 36,
  "leis": [
@@ -528,39 +528,6 @@
    "data": "2026-08-17",
    "ementa": "Altera a Lei nº 14.293, de 4 de janeiro de 2022, que dispõe sobre o Programa de Venda em Balcão (ProVB); e a Lei nº 8.171, de 17 de janeiro de 1991, para dispor sobre a realização de leilões públicos destinados à formação de estoques.",
    "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15490.htm",
-   "noAcervo": false,
-   "visto": "2026-10-21"
-  },
-  {
-   "chave": "lei-15487-2026",
-   "tipo": "LEI",
-   "numero": "Lei nº 15.487/2026",
-   "pedido": "Lei 15.487/2026",
-   "data": "2026-08-06",
-   "ementa": "Institui medidas de enfrentamento e repressão ao crime de violência sexual contra criança ou adolescente, inclusive no ambiente digital e com uso de inteligência artificial; e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), e a Lei nº 12.850, de 2 de agosto de 2013 (Lei de Combate ao Crime Organizado), para recrudescer o tratamento penal aos criminosos sexuais.",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15487.htm",
-   "noAcervo": false,
-   "visto": "2026-10-21"
-  },
-  {
-   "chave": "lei-15486-2026",
-   "tipo": "LEI",
-   "numero": "Lei nº 15.486/2026",
-   "pedido": "Lei 15.486/2026",
-   "data": "2026-08-06",
-   "ementa": "Altera a Lei nº 8.036, de 11 de maio de 1990, para prorrogar o prazo de aplicação de recursos do Fundo de Garantia do Tempo de Serviço em operações de crédito destinadas às entidades hospitalares filantrópicas e às instituições sem fins lucrativos; e dispõe sobre a aplicação do § 2º do art. 38 da Lei Complementar nº 187, de 16 de dezembro de 2021.",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15486.htm",
-   "noAcervo": false,
-   "visto": "2026-10-21"
-  },
-  {
-   "chave": "lc-234-2026",
-   "tipo": "LC",
-   "numero": "Lei Complementar nº 234/2026",
-   "pedido": "Lei Complementar 234/2026",
-   "data": "2026-08-06",
-   "ementa": "Altera a Lei Complementar nº 141, de 13 de janeiro de 2012, para permitir que o serviço de atendimento pré-hospitalar dos corpos de bombeiros militares dos Estados e do Distrito Federal perceba emendas parlamentares destinadas às ações e serviços públicos de saúde.",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp234.htm",
    "noAcervo": false,
    "visto": "2026-10-21"
   }
