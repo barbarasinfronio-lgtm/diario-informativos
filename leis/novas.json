@@ -1,8 +1,52 @@
 {
- "atualizado": "2026-12-05",
+ "atualizado": "2026-12-07",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
- "ignoradas": 36,
+ "ignoradas": 40,
  "leis": [
+  {
+   "chave": "lei-15573-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.573/2026",
+   "pedido": "Lei 15.573/2026",
+   "data": "2026-12-04",
+   "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para determinar que o abastecimento de medicamentos e de produtos para a saúde nos entes da Federação seja controlado por meio de sistema integrado de acompanhamento em tempo real do consumo e do estoque.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15573.htm",
+   "noAcervo": false,
+   "visto": "2026-12-07"
+  },
+  {
+   "chave": "lei-15572-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.572/2026",
+   "pedido": "Lei 15.572/2026",
+   "data": "2026-12-04",
+   "ementa": "Dispõe sobre os requisitos essenciais relativos aos implantes cirúrgicos; e estabelece a notificação compulsória das falhas detectadas em implantes.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15572.htm",
+   "noAcervo": false,
+   "visto": "2026-12-07"
+  },
+  {
+   "chave": "lei-15570-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.570/2026",
+   "pedido": "Lei 15.570/2026",
+   "data": "2026-12-04",
+   "ementa": "Dispõe sobre o compartilhamento de infraestrutura física aérea de titularidade de concessionárias ou permissionárias de serviços públicos de distribuição de energia elétrica com prestadoras de serviços de telecomunicações; e altera as Leis nºs 9.427, de 26 de dezembro de 1996, 9.472, de 16 de julho de 1997, e 14.947, de 2 de agosto de 2024.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15570.htm",
+   "noAcervo": false,
+   "visto": "2026-12-07"
+  },
+  {
+   "chave": "lc-240-2026",
+   "tipo": "LC",
+   "numero": "Lei Complementar nº 240/2026",
+   "pedido": "Lei Complementar 240/2026",
+   "data": "2026-12-04",
+   "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações (Fust), e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp240.htm",
+   "noAcervo": false,
+   "visto": "2026-12-07"
+  },
   {
    "chave": "lei-15566-2026",
    "tipo": "LEI",
