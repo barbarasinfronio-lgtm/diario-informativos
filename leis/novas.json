@@ -1,8 +1,63 @@
 {
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-08",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
  "ignoradas": 40,
  "leis": [
+  {
+   "chave": "lei-15577-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.577/2026",
+   "pedido": "Lei 15.577/2026",
+   "data": "2026-12-07",
+   "ementa": "Autoriza a criação de linhas de crédito para composição de dívidas para liquidação ou amortização de operações de crédito rural e de Cédulas de Produto Rural (CPR); autoriza a participação da União em fundo garantidor destinado à cobertura de operações de crédito rural contratadas por produtores rurais afetados por eventos climáticos adversos; e revoga a Medida Provisória nº 1.376, de 15 de julho de 2026.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15577.htm",
+   "noAcervo": false,
+   "visto": "2026-12-08"
+  },
+  {
+   "chave": "lei-15576-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.576/2026",
+   "pedido": "Lei 15.576/2026",
+   "data": "2026-12-07",
+   "ementa": "Altera a Lei nº 15.473, de 22 de julho de 2026, para ampliar o limite de recursos destinados às linhas de financiamento e estabelecer regras para a sua aplicação.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15576.htm",
+   "noAcervo": false,
+   "visto": "2026-12-08"
+  },
+  {
+   "chave": "lei-15575-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.575/2026",
+   "pedido": "Lei 15.575/2026",
+   "data": "2026-12-07",
+   "ementa": "Dispõe sobre as condições de trabalho de mulheres com diagnóstico, em tratamento ou em período de espera de remissão de câncer de mama e institui o Programa Empresa Rosa e o Selo Rosa.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15575.htm",
+   "noAcervo": false,
+   "visto": "2026-12-08"
+  },
+  {
+   "chave": "lei-15574-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.574/2026",
+   "pedido": "Lei 15.574/2026",
+   "data": "2026-12-07",
+   "ementa": "Altera a Lei nº 9.393, de 19 de dezembro de 1996, para considerar como efetivamente utilizada a área dos imóveis rurais que estejam comprovadamente situados em área de ocorrência de calamidade pública da qual resulte frustração de safras ou destruição de pastagens, para efeitos de Imposto sobre a Propriedade Territorial Rural (ITR).",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15574.htm",
+   "noAcervo": false,
+   "visto": "2026-12-08"
+  },
+  {
+   "chave": "lc-241-2026",
+   "tipo": "LC",
+   "numero": "Lei Complementar nº 241/2026",
+   "pedido": "Lei Complementar 241/2026",
+   "data": "2026-12-07",
+   "ementa": "Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor.",
+   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp241.htm",
+   "noAcervo": false,
+   "visto": "2026-12-08"
+  },
   {
    "chave": "lei-15573-2026",
    "tipo": "LEI",
