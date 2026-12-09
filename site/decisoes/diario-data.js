@@ -6,6 +6,7 @@
  * nada do conteúdo dos informativos é copiado para este arquivo.
  */
   var STF_DATA = [
+    { edicao: 1239, ano: 2026, data: "2026-12-01", sumula: null },
     { edicao: 1238, ano: 2026, data: "2026-11-24", sumula: null },
     { edicao: 1237, ano: 2026, data: "2026-11-16", sumula: null },
     { edicao: 1236, ano: 2026, data: "2026-11-10", sumula: null },
@@ -2349,6 +2350,7 @@
 
   // Plenário Virtual em Evidência (STF) — numeração reinicia a cada ano.
   var STFPV_DATA = [
+    { edicao: 39, ano: 2026, data: "2026-12-04", sumula: null, link: "http://www.stf.jus.br/arquivo/cms/codi/anexo/PV_EM_EVIDENCIA/2026/PVE39_2026_Partes1e2.pdf" },
     { edicao: 38, ano: 2026, data: "2026-11-27", sumula: null, link: "http://www.stf.jus.br/arquivo/cms/codi/anexo/PV_EM_EVIDENCIA/2026/PVE38_2026_Partes1e2.pdf" },
     { edicao: 37, ano: 2026, data: "2026-11-20", sumula: null, link: "http://www.stf.jus.br/arquivo/cms/codi/anexo/PV_EM_EVIDENCIA/2026/PVE37_2026_Partes1e2.pdf" },
     { edicao: 36, ano: 2026, data: "2026-11-13", sumula: null, link: "http://www.stf.jus.br/arquivo/cms/codi/anexo/PV_EM_EVIDENCIA/2026/PVE36_2026_Partes1e2.pdf" },
