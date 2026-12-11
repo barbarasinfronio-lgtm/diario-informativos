@@ -1,8 +1,30 @@
 {
- "atualizado": "2026-12-08",
+ "atualizado": "2026-12-11",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
- "ignoradas": 40,
+ "ignoradas": 41,
  "leis": [
+  {
+   "chave": "lei-15580-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.580/2026",
+   "pedido": "Lei 15.580/2026",
+   "data": "2026-12-09",
+   "ementa": "Institui a Mobilização Nacional dos 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15580.htm",
+   "noAcervo": false,
+   "visto": "2026-12-11"
+  },
+  {
+   "chave": "lei-15579-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.579/2026",
+   "pedido": "Lei 15.579/2026",
+   "data": "2026-12-09",
+   "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), para fixar em 20 (vinte) anos o prazo prescricional de pretensão de reparação civil das vítimas de crimes contra a dignidade sexual de crianças e adolescentes.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15579.htm",
+   "noAcervo": false,
+   "visto": "2026-12-11"
+  },
   {
    "chave": "lei-15577-2026",
    "tipo": "LEI",
