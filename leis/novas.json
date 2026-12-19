@@ -1,8 +1,19 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-19",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
  "ignoradas": 41,
  "leis": [
+  {
+   "chave": "lei-15589-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.589/2026",
+   "pedido": "Lei 15.589/2026",
+   "data": "2026-12-17",
+   "ementa": "Institui a Força Nacional do Sistema Único de Saúde (FN-SUS).",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15589.htm",
+   "noAcervo": false,
+   "visto": "2026-12-19"
+  },
   {
    "chave": "lei-15588-2026",
    "tipo": "LEI",
