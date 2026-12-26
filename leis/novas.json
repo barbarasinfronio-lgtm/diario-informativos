@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-26",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
- "ignoradas": 41,
+ "ignoradas": 40,
  "leis": [
   {
    "chave": "lc-242-2026",
@@ -716,17 +716,6 @@
    "ementa": "Institui a Política Nacional de Proteção dos Direitos da Pessoa com Síndrome de Tourette.",
    "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15492.htm",
    "noAcervo": false,
-   "visto": "2026-10-21"
-  },
-  {
-   "chave": "lc-235-2026",
-   "tipo": "LC",
-   "numero": "Lei Complementar nº 235/2026",
-   "pedido": "Lei Complementar 235/2026",
-   "data": "2026-08-27",
-   "ementa": "Dispõe sobre regras para renúncias de receita com o objetivo de mitigar os impactos econômicos causados pelo choque no mercado internacional de energia decorrente do conflito no Oriente Médio e excepcionaliza os benefícios tributários destinados à Política Nacional de Minerais Críticos e Estratégicos, ao Programa de Desenvolvimento da Indústria de Fertilizantes e à realização da Copa do Mundo Feminina, e dá outras providências.",
-   "link": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm",
-   "noAcervo": true,
    "visto": "2026-10-21"
   }
  ]
