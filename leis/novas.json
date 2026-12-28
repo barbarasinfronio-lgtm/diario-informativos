@@ -1,8 +1,52 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-28",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
- "ignoradas": 40,
+ "ignoradas": 45,
  "leis": [
+  {
+   "chave": "lei-15598-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.598/2026",
+   "pedido": "Lei 15.598/2026",
+   "data": "2026-12-23",
+   "ementa": "Altera a Lei nº 14.751, de 12 de dezembro de 2023, para estabelecer, em âmbito nacional, as idades máximas para ingresso nas carreiras das polícias militares e dos corpos de bombeiros militares dos Estados e do Distrito Federal.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15598.htm",
+   "noAcervo": false,
+   "visto": "2026-12-28"
+  },
+  {
+   "chave": "lei-15597-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.597/2026",
+   "pedido": "Lei 15.597/2026",
+   "data": "2026-12-23",
+   "ementa": "Institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular e dispõe sobre sua utilização.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15597.htm",
+   "noAcervo": false,
+   "visto": "2026-12-28"
+  },
+  {
+   "chave": "lei-15596-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.596/2026",
+   "pedido": "Lei 15.596/2026",
+   "data": "2026-12-23",
+   "ementa": "Altera a Lei nº 12.761, de 27 de dezembro de 2012, para incluir os eventos esportivos entre as áreas culturais financiadas pelo vale-cultura.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15596.htm",
+   "noAcervo": false,
+   "visto": "2026-12-28"
+  },
+  {
+   "chave": "lei-15593-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.593/2026",
+   "pedido": "Lei 15.593/2026",
+   "data": "2026-12-23",
+   "ementa": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Agricultura e Pecuária, do Trabalho e Emprego, da Gestão e da Inovação em Serviços Públicos e das Cidades, crédito especial no valor de R$ 2.758.001,00, para os fins que especifica.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15593.htm",
+   "noAcervo": false,
+   "visto": "2026-12-28"
+  },
   {
    "chave": "lc-242-2026",
    "tipo": "LC",
