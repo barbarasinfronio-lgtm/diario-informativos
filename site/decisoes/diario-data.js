@@ -6,6 +6,7 @@
  * nada do conteúdo dos informativos é copiado para este arquivo.
  */
   var STF_DATA = [
+    { edicao: 1241, ano: 2026, data: "2026-12-17", sumula: null },
     { edicao: 1240, ano: 2026, data: "2026-12-10", sumula: null },
     { edicao: 1239, ano: 2026, data: "2026-12-01", sumula: null },
     { edicao: 1238, ano: 2026, data: "2026-11-24", sumula: null },
@@ -1249,6 +1250,7 @@
   ];
 
   var STJ_DATA = [
+    { edicao: 914, ano: 2026, data: "2026-12-15", sumula: null, link: "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0914" },
     { edicao: 913, ano: 2026, data: "2026-12-09", sumula: null, link: "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0913" },
     { edicao: 912, ano: 2026, data: "2026-12-01", sumula: null, link: "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0912" },
     { edicao: 911, ano: 2026, data: "2026-11-24", sumula: null, link: "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0911" },
@@ -2353,6 +2355,7 @@
 
   // Plenário Virtual em Evidência (STF) — numeração reinicia a cada ano.
   var STFPV_DATA = [
+    { edicao: 41, ano: 2026, data: "2026-12-16", sumula: null, link: "https://cms.stf.jus.br/wp-content/uploads/2026/12/PV_em_Evidencia_41_2026-partes-1-e-2.pdf" },
     { edicao: 40, ano: 2026, data: "2026-12-11", sumula: null, link: "https://cms.stf.jus.br/wp-content/uploads/2026/12/PVE-40_2026_Partes-1-e-2.pdf" },
     { edicao: 39, ano: 2026, data: "2026-12-04", sumula: null, link: "http://www.stf.jus.br/arquivo/cms/codi/anexo/PV_EM_EVIDENCIA/2026/PVE39_2026_Partes1e2.pdf" },
     { edicao: 38, ano: 2026, data: "2026-11-27", sumula: null, link: "http://www.stf.jus.br/arquivo/cms/codi/anexo/PV_EM_EVIDENCIA/2026/PVE38_2026_Partes1e2.pdf" },
@@ -3306,6 +3309,7 @@
   ];
 
   var CNJ_DATA = [
+    { edicao: 19, ano: 2026, data: "2026-12-23", sumula: null, link: "https://atos.cnj.jus.br/files/original141329202612236b2bd70918f6d.pdf" },
     { edicao: 18, ano: 2026, data: "2026-11-30", sumula: null, link: "https://atos.cnj.jus.br/files/original213834202611306b0decdab6b9a.pdf" },
     { edicao: 17, ano: 2026, data: "2026-11-27", sumula: null, link: "https://atos.cnj.jus.br/files/original134109202611276b098875b2a25.pdf" },
     { edicao: 16, ano: 2026, data: "2026-11-09", sumula: null, link: "https://atos.cnj.jus.br/files/original225705202611096af24fc197d8d.pdf" },
@@ -3748,6 +3752,8 @@
   ];
 
   var CNMP_DATA = [
+    { edicao: 16, ano: 2026, data: "2026-10-27", sumula: null, link: "https://www.cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Boletim-16-sesso-27.10.26.pdf" },
+    { edicao: 12, ano: 2026, data: "2026-08-25", sumula: null, link: "https://www.cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Boletim-12-sesso-25.08.26.pdf" },
     { edicao: 11, ano: 2026, data: "2026-08-06", sumula: null, link: "https://www.cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Boletim-11a-sesso-06.08.26.pdf" },
     { edicao: 10, ano: 2026, data: "2026-06-23", sumula: null, link: "https://www.cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Boletim_10a_Sessao_2026-23-06-2026.pdf" },
     { edicao: 8, ano: 2026, data: "2026-05-26", sumula: null, link: "https://www.cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Boletim-8a-Sessao-2026-26-05-2026.pdf" },
