@@ -42975,6 +42975,26 @@ var RG_REPETITIVOS_DATA = [
   "link": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7282247",
   "historico": "Assunto: 10287-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Servidor Público Civil | Jornada de Trabalho | 10382-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Concurso Público / Edital | Anulação",
   "questao": "Recurso extraordinário em que se discute, à luz do artigo 22, XVI, da Constituição Federal, se os municípios detêm competência para fixar, no âmbito de seu regime estatutário, jornada de trabalho superior a 30 horas semanais para profissionais fisioterapeutas e terapeutas ocupacionais, em desacordo com o limite estabelecido pela Lei Federal nº 8.856/1994."
+ },
+ {
+  "id": 2705,
+  "tema": "1507",
+  "area": "Direito Administrativo",
+  "orgao": "STF",
+  "tipo": "rg",
+  "titulo": "Constitucionalidade dos mecanismos de transparência salarial e de mitigação das desigualdades remuneratórias entre mulheres e homens, instituídos pela Lei nº 14.611/2023 e regulamentados pelo Decreto nº 11.795/2023 e pela Portaria MTE nº 3.714/2023",
+  "tese": "Constitucionalidade dos mecanismos de transparência salarial e de mitigação das desigualdades remuneratórias entre mulheres e homens, instituídos pela Lei nº 14.611/2023 e regulamentados pelo Decreto nº 11.795/2023 e pela Portaria MTE nº 3.714/2023",
+  "destaque": "Constitucionalidade dos mecanismos de transparência salarial e de mitigação das desigualdades remuneratórias entre mulheres e homens, instituídos pela Lei nº 14.611/2023 e regulamentados pelo Decreto nº 11.795/2023 e pela Portaria MTE nº 3.714/2023",
+  "processo": "ARE 1601941",
+  "relator": "Presidência do STF",
+  "data": "18/12/2026",
+  "info": "",
+  "status": "vigente",
+  "risco": "Alta",
+  "motivo": "julgado em 2026 (tese muito recente); reafirmação de jurisprudência; tema novo importado do portal do STF",
+  "link": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7572690",
+  "historico": "Assunto: 14203-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Lei Geral de Proteção de Dados (LGPD) | Proteção de Dados Pessoais | 14204-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Lei Geral de Proteção de Dados (LGPD) | Privacidade | 11899-DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO | Atos Administrativos | Ato Normativo",
+  "questao": ": Recursos extraordinários em que se discute, à luz dos artigos 5º; I; 7º; XX; XXX; 84; IV; 87; parágrafo único; II, da Constituição Federal, a constitucionalidade dos mecanismos de transparência, de fiscalização, de correção de distorções remuneratórias e de promoção da política pública dirigida à concretização da igualdade entre mulheres e homens no âmbito das relações de trabalho, instituídos pela Lei nº 14.611/2023 e regulamentados pelo Decreto nº 11.795/2023 e pela Portaria MTE nº 3.714/2023."
  }
 ];
 
