@@ -128,16 +128,8 @@
   "motivo": "a página não traz a lista (carrega por JavaScript); conferir pelo Chrome"
  },
  "trt6": {
-  "estado": "ok",
-  "no_acervo": 44,
-  "na_fonte": 41,
-  "novas": [],
-  "canceladas_nao_marcadas": [],
-  "sumiram_da_fonte": [
-   33,
-   34,
-   35
-  ]
+  "estado": "falhou",
+  "motivo": "HTTP 404"
  },
  "trt1_teses": {
   "estado": "precisa do Chrome",
@@ -200,12 +192,8 @@
   "motivo": "a página não traz a lista (carrega por JavaScript); conferir pelo Chrome"
  },
  "trt18": {
-  "estado": "ok",
-  "no_acervo": 69,
-  "na_fonte": 69,
-  "novas": [],
-  "canceladas_nao_marcadas": [],
-  "sumiram_da_fonte": []
+  "estado": "precisa do Chrome",
+  "motivo": "a página não traz a lista (carrega por JavaScript); conferir pelo Chrome"
  },
  "trt20": {
   "estado": "precisa do Chrome",
@@ -408,8 +396,8 @@
   "sumiram_da_fonte": []
  },
  "tjmt": {
-  "estado": "precisa do Chrome",
-  "motivo": "a página não traz a lista (carrega por JavaScript); conferir pelo Chrome"
+  "estado": "falhou",
+  "motivo": "HTTP 503"
  },
  "tjpa": {
   "estado": "ok",
