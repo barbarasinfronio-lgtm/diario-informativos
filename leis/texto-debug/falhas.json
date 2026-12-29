@@ -7,7 +7,7 @@
  },
  "https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=170934": {
   "v": 3,
-  "em": "2026-11-22",
+  "em": "2026-12-29",
   "numero": "Lei Estadual (PR) nº 18.877/2016",
   "nome": "Processo administrativo tributário do Paraná",
   "motivo": "abre outra norma (\"Exibir Ato Página para impressão Alterado Compilado Original Resolução SEED 1004\")"
@@ -200,14 +200,14 @@
  },
  "https://www2.aneel.gov.br/cedoc/ren20211000.pdf": {
   "v": 3,
-  "em": "2026-11-22",
+  "em": "2026-12-29",
   "numero": "Resolução Normativa ANEEL nº 1.000/2021",
   "nome": "Regras de prestação do serviço público de energia elétrica",
   "motivo": "erro ao abrir: HTTP 403 (o site recusou ou a página mudou)"
  },
  "https://www.al.to.leg.br/arquivos/lei_1287-2001_43522.PDF": {
   "v": 3,
-  "em": "2026-11-22",
+  "em": "2026-12-29",
   "numero": "Lei Estadual (TO) nº 1.287/2001",
   "nome": "Código Tributário do Estado do Tocantins",
   "motivo": "erro ao abrir: HTTP 404 (o site recusou ou a página mudou)"
@@ -592,7 +592,7 @@
  },
  "https://legislacao.sef.sc.gov.br/html/leis/1996/lei_96_10297.htm": {
   "v": 3,
-  "em": "2026-11-22",
+  "em": "2026-12-29",
   "numero": "Lei Estadual (SC) nº 10.297/1996",
   "nome": "ICMS — Santa Catarina",
   "motivo": "abre outra norma (\"O GOVERNADOR DO ESTADO DE SANTA CATARINA, Faço saber a todos os habitantes deste\")"
@@ -725,9 +725,16 @@
  },
  "https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=135670": {
   "v": 3,
-  "em": "2026-11-22",
+  "em": "2026-12-29",
   "numero": "Lei Estadual (PR) nº 18.419/2015",
   "nome": "Estatuto da Pessoa com Deficiência do Estado do Paraná — reserva de percentual de vagas para pessoas com deficiência em concursos públicos estaduais",
   "motivo": "abre outra norma (\"Exibir Ato Página para impressão Alterado Compilado Original Resolução SEED 535 \")"
+ },
+ "https://antigo.sefa.pa.gov.br/legislacao/interna/lei/lp2021_09260.pdf": {
+  "v": 3,
+  "em": "2026-12-29",
+  "numero": "Lei Estadual (PA) nº 9.260/2021",
+  "nome": "Dispõe sobre a transação resolutiva de litígio relativo à cobrança de créditos da Fazenda Pública estadual",
+  "motivo": "erro ao abrir: https://antigo.sefa.pa.gov.br/legislacao/interna/lei/lp2021_09260.pdf → sem resposta (timeout)"
  }
 }
