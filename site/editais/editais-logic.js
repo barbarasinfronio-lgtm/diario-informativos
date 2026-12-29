@@ -9,6 +9,11 @@
   var root = document.getElementById("editais-main");
   if (!root) return;
 
+  // painel dos concursos com edital aberto ou a caminho, no topo da página
+  var sAbertos = document.createElement("script");
+  sAbertos.src = "https://barbarasinfronio-lgtm.github.io/diario-informativos/concursos-abertos.js";
+  document.head.appendChild(sAbertos);
+
   var ES = null;
   var changing = false;        // "Alterar edital principal" aberto
   var readMap = {};            // chaves lidas: "materia:slug" -> true (Diário de Leis)
