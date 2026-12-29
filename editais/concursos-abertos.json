@@ -1,0 +1,170 @@
+{
+ "conferidoEm": "2026-12-29",
+ "concursos": [
+  {
+   "carreira": "Defensoria",
+   "orgao": "DPE-RN",
+   "cargo": "Defensor Público Substituto",
+   "banca": "Cebraspe",
+   "inscricaoInicio": "2026-12-15",
+   "inscricaoFim": "2027-01-13",
+   "prova": "2027-04-04",
+   "vagas": "10 + cadastro de reserva",
+   "fonte": "https://blog.grancursosonline.com.br/concurso-dpe-rn-defensor/"
+  },
+  {
+   "carreira": "Delegado",
+   "orgao": "PC-AC",
+   "cargo": "Delegado de Polícia Civil",
+   "banca": "Idecan",
+   "inscricaoInicio": "2026-11-11",
+   "inscricaoFim": "2027-01-14",
+   "prova": "2027-02-28",
+   "vagas": "8",
+   "fonte": "https://blog.grancursosonline.com.br/concurso-policia-civil-ac-delegado/",
+   "nota": "Há fonte que indica a prova em 24/01/2027."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "PGE-BA",
+   "cargo": "Procurador do Estado",
+   "banca": "FCC",
+   "inscricaoInicio": "2027-01-11",
+   "inscricaoFim": "2027-02-19",
+   "prova": "2027-04-24",
+   "vagas": "20",
+   "fonte": "https://blog.grancursosonline.com.br/concurso-pge-BA-procurador/"
+  },
+  {
+   "carreira": "Delegado",
+   "orgao": "PC-TO",
+   "cargo": "Delegado de Polícia Civil",
+   "banca": "Cebraspe",
+   "inscricaoInicio": "2027-01-11",
+   "inscricaoFim": "2027-02-01",
+   "prova": "2027-04-18",
+   "vagas": "69",
+   "fonte": "https://blog.grancursosonline.com.br/concursos-juridicos/",
+   "nota": "As fontes divergem sobre a banca: confirme no edital."
+  },
+  {
+   "carreira": "Defensoria",
+   "orgao": "DPE-SP",
+   "cargo": "Defensor Público",
+   "banca": "FCC",
+   "inscricaoInicio": "2026-10-13",
+   "inscricaoFim": "2026-11-11",
+   "prova": "2027-01-10",
+   "vagas": "70",
+   "fonte": "https://www.concursosfcc.com.br/concursos/dpesp126/index.html"
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "TJAP",
+   "cargo": "Juiz de Direito Substituto",
+   "banca": "FGV",
+   "inscricaoFim": "2026-11-13",
+   "prova": "2027-01-24",
+   "vagas": "15 + cadastro de reserva",
+   "fonte": "https://magistrarcursos.com.br/blog/concursos-provas-janeiro-2027/"
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "TJSC",
+   "cargo": "Juiz Substituto",
+   "banca": "FGV",
+   "inscricaoFim": "2026-11-26",
+   "prova": "2027-01-31",
+   "vagas": "15 + cadastro de reserva",
+   "fonte": "https://magistrarcursos.com.br/blog/concursos-provas-janeiro-2027/"
+  },
+  {
+   "carreira": "Delegado",
+   "orgao": "PC-PE",
+   "cargo": "Delegado de Polícia",
+   "banca": "Cebraspe",
+   "inscricaoFim": "2026-12-16",
+   "prova": "2027-03-14",
+   "vagas": "45",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "AGU",
+   "cargo": "Advogado da União, Procurador da Fazenda Nacional, Procurador Federal e do Banco Central",
+   "banca": "Cebraspe",
+   "vagas": "170",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/",
+   "nota": "Banca contratada; o edital pode sair a qualquer momento."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "PGE-MA",
+   "cargo": "Procurador do Estado",
+   "banca": "FCC",
+   "vagas": "10 + cadastro de reserva",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "PGE-RS",
+   "cargo": "Procurador do Estado",
+   "banca": "Fundatec",
+   "fonte": "https://blog.grancursosonline.com.br/concursos-juridicos/"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "PGM Palmas",
+   "cargo": "Procurador do Município",
+   "banca": "FCC",
+   "vagas": "5",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "MPC-MA",
+   "cargo": "Procurador de Contas",
+   "banca": "Cebraspe",
+   "vagas": "1",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
+  },
+  {
+   "carreira": "Defensoria",
+   "orgao": "DPU",
+   "cargo": "Defensor Público Federal",
+   "banca": "Cebraspe",
+   "fonte": "https://blog.grancursosonline.com.br/concursos-juridicos/",
+   "nota": "As fontes divergem sobre a contratação da banca."
+  },
+  {
+   "carreira": "Ministério Público",
+   "orgao": "MP-AP",
+   "cargo": "Promotor de Justiça Substituto",
+   "banca": "FCC",
+   "vagas": "5 + cadastro de reserva",
+   "fonte": "https://mp365.com.br/concursos"
+  },
+  {
+   "carreira": "Ministério Público",
+   "orgao": "MP-RJ",
+   "cargo": "Promotor de Justiça Substituto",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/",
+   "nota": "Edital previsto para o 1º bimestre de 2027."
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "TJDFT",
+   "cargo": "Juiz de Direito Substituto",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/",
+   "nota": "Comissão formada; edital sem data."
+  },
+  {
+   "carreira": "Delegado",
+   "orgao": "PC-RJ",
+   "cargo": "Delegado de Polícia",
+   "banca": "Cesgranrio",
+   "vagas": "85",
+   "fonte": "https://blog.grancursosonline.com.br/concursos-juridicos/"
+  }
+ ]
+}
