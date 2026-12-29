@@ -109,105 +109,119 @@
    "orgao": "Câmara de Guarujá/SP",
    "cargo": "Procurador Legislativo",
    "inscricaoFim": "2027-01-04",
-   "prova": "2027-03-07"
+   "prova": "2027-03-07",
+   "fonte": "https://www.pciconcursos.com.br/noticias/camara-de-guaruja-sp-abre-concurso-para-procurador-legislativo"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Câmara de Sertãozinho/SP",
    "cargo": "Procurador Legislativo",
    "inscricaoFim": "2027-02-04",
-   "prova": "2027-03-21"
+   "prova": "2027-03-21",
+   "fonte": "https://www.pciconcursos.com.br/noticias/camara-de-sertaozinho-sp-abre-concurso-publico-com-salarios-de-ate-15664"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Jandira/SP",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-01-04",
-   "prova": "2027-02-21"
+   "prova": "2027-02-21",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Pirangi/SP",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-01-04",
-   "prova": "2027-01-17"
+   "prova": "2027-01-17",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pirangi-sp-abre-concurso-com-22-vagas-e-salarios-de-ate-8623"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Birigui/SP",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-01-07",
-   "prova": "2027-02-14"
+   "prova": "2027-02-14",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Duartina/SP",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-01-08",
-   "prova": "2027-01-31"
+   "prova": "2027-01-31",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-duartina-sp-abre-3-concursos-com-55-vagas-e-salarios-de-ate-12865"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Itu/SP",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-02-15",
-   "prova": "2027-03-21"
+   "prova": "2027-03-21",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Santa Luzia/MG",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-01-15",
-   "prova": "2027-03-14"
+   "prova": "2027-03-14",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-8628"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Lagoa Santa/MG",
    "cargo": "Procurador Municipal",
-   "inscricaoFim": "2027-01-18",
-   "prova": "2027-02-21"
+   "nota": "Suspenso pelo Decreto Municipal nº 6.263, de 15/12/2026; aguarda novo cronograma. O edital previa 1 vaga de Procurador Municipal.",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lagoa-santa-mg-suspende-concurso-publico-do-edital-n-001-2026"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Pinhais/PR",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-01-07",
-   "prova": "2027-01-24"
+   "prova": "2027-01-24",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinhais-pr-abre-tres-novos-concursos-publicos-com-salarios-iniciais-de-ate-21-mil"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "São Jorge do Ivaí/PR",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-01-10",
-   "prova": "2027-02-14"
+   "prova": "2027-02-14",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jorge-do-ivai-pr-abre-concurso-publico-com-salarios-de-ate-10314"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Chapecó/SC",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-01-07",
-   "prova": "2027-02-14"
+   "prova": "2027-02-14",
+   "fonte": "https://www.pciconcursos.com.br/noticias/municipio-de-chapeco-sc-abre-concurso-com-91-vagas-e-salarios-de-ate-25599"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Saudades/SC",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-01-12",
-   "prova": "2027-01-31"
+   "prova": "2027-01-31",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-saudades-sc-abre-concurso-com-salarios-iniciais-de-ate-7414"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Santana da Boa Vista/RS",
    "cargo": "Procurador Municipal",
    "inscricaoFim": "2027-01-10",
-   "prova": "2027-01-31"
+   "prova": "2027-01-31",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-concurso-com-salarios-de-ate-15442"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Câmara de Pinhão/PR",
    "cargo": "Advogado (cadastro de reserva)",
    "inscricaoFim": "2026-12-28",
-   "prova": "2027-01-17"
+   "prova": "2027-01-17",
+   "fonte": "https://www.pciconcursos.com.br/noticias/camara-de-pinhao-pr-abre-concurso-publico-com-salarios-de-ate-7785"
   },
   {
    "carreira": "Procuradoria",
@@ -215,7 +229,8 @@
    "cargo": "Advogado",
    "inscricaoFim": "2027-01-06",
    "prova": "2027-01-31",
-   "nota": "Uma fonte indica a prova em 14/02/2027."
+   "nota": "Uma fonte indica a prova em 14/02/2027.",
+   "fonte": "https://www.pciconcursos.com.br/noticias/camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas"
   },
   {
    "carreira": "Procuradoria",
@@ -223,21 +238,24 @@
    "cargo": "Advogado Legislativo",
    "inscricaoInicio": "2027-01-11",
    "inscricaoFim": "2027-01-31",
-   "prova": "2027-02-21"
+   "prova": "2027-02-21",
+   "fonte": "https://www.pciconcursos.com.br/noticias/camara-de-bom-jesus-dos-perdoes-sp-abre-concurso-com-salarios-de-ate-7479"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Luislândia/MG",
    "cargo": "Advogado",
    "inscricaoFim": "2027-01-06",
-   "prova": "2027-01-31"
+   "prova": "2027-01-31",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luislandia-mg-abre-concurso-publico-com-vagas-em-diversas-areas"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Major Gercino/SC",
    "cargo": "Advogado",
    "inscricaoFim": "2027-01-07",
-   "prova": "2027-01-31"
+   "prova": "2027-01-31",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-major-gercino-sc-abre-concurso-publico-com-salarios-de-ate-5000"
   },
   {
    "carreira": "Procuradoria",
@@ -245,7 +263,8 @@
    "cargo": "Advogado",
    "inscricaoFim": "2027-01-08",
    "prova": "2027-01-24",
-   "nota": "Prova prática em 28/02/2027."
+   "nota": "Prova prática em 28/02/2027.",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paicandu-pr-abre-concurso-publico-com-salarios-de-ate-7643"
   },
   {
    "carreira": "Procuradoria",
@@ -253,7 +272,8 @@
    "cargo": "Procurador Jurídico",
    "inscricaoFim": "2027-01-14",
    "prova": "2027-01-31",
-   "nota": "Prazo de inscrição a confirmar."
+   "nota": "Prazo de inscrição a confirmar.",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-salarios-de-ate-6831"
   },
   {
    "carreira": "Procuradoria",
@@ -261,35 +281,40 @@
    "cargo": "Procurador Jurídico",
    "inscricaoFim": "2027-01-18",
    "prova": "2027-02-28",
-   "nota": "Inscrições prorrogadas."
+   "nota": "Inscrições prorrogadas.",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sede-nova-rs-prorroga-inscricoes-de-concurso-publico-e-processo-seletivo"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Patis/MG",
    "cargo": "Advogado",
    "inscricaoFim": "2027-01-15",
-   "prova": "2027-01-31"
+   "prova": "2027-01-31",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-patis-mg-abre-concurso-com-salarios-de-ate-13500"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Balneário Rincão/SC",
    "cargo": "Advogado",
    "inscricaoFim": "2027-01-20",
-   "prova": "2027-02-13"
+   "prova": "2027-02-13",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-balneario-rincao-sc-abre-concurso-para-15-vagas-e-cadastro-reserva"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Jesuítas/PR",
    "cargo": "Advogado",
    "inscricaoFim": "2027-02-03",
-   "prova": "2027-02-28"
+   "prova": "2027-02-28",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jesuitas-pr-abre-concurso-publico-com-34-vagas-e-salarios-de-ate-15574"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "São José dos Pinhais/PR",
    "cargo": "Advogado",
    "inscricaoFim": "2027-02-11",
-   "prova": "2027-04-04"
+   "prova": "2027-04-04",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-pinhais-pr-abre-concurso-com-83-vagas-e-cadastro-reserva"
   },
   {
    "carreira": "Procuradoria",
@@ -297,7 +322,8 @@
    "cargo": "Advogado",
    "inscricaoInicio": "2027-02-04",
    "inscricaoFim": "2027-03-08",
-   "prova": "2027-04-18"
+   "prova": "2027-04-18",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cambui-mg-anuncia-concurso-publico-para-o-cargo-de-advogado"
   },
   {
    "carreira": "Procuradoria",
@@ -305,19 +331,22 @@
    "cargo": "Advogado",
    "inscricaoInicio": "2027-02-22",
    "inscricaoFim": "2027-03-23",
-   "nota": "Data da prova não informada."
+   "nota": "Data da prova não informada.",
+   "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caparao-mg-abre-concurso-publico-com-87-vagas-e-salarios-de-ate-5692"
   },
   {
    "carreira": "Magistratura",
    "orgao": "TJCE",
    "cargo": "Juiz Substituto",
-   "nota": "Novo concurso autorizado em 03/12/2026; comissão formada."
+   "nota": "Novo concurso autorizado em 03/12/2026; comissão formada.",
+   "fonte": "https://magistrarcursos.com.br/blog/concursos-juiz/"
   },
   {
    "carreira": "Magistratura",
    "orgao": "TJDFT",
    "cargo": "Juiz de Direito Substituto",
-   "nota": "Autorizado; banca Cebraspe; 20 vagas."
+   "nota": "Autorizado; banca Cebraspe; 20 vagas.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Magistratura",
@@ -329,25 +358,29 @@
    "carreira": "Magistratura",
    "orgao": "TJRR",
    "cargo": "Juiz Substituto",
-   "nota": "Comissão formada."
+   "nota": "Comissão formada.",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
   },
   {
    "carreira": "Magistratura",
    "orgao": "TJPB",
    "cargo": "Juiz Substituto",
-   "nota": "Aguarda definição da banca."
+   "nota": "Aguarda definição da banca.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Magistratura",
    "orgao": "TRF1, TRF3, TRF4 e TRF6",
    "cargo": "Juiz Federal Substituto",
-   "nota": "Previstos na proposta orçamentária de 2027."
+   "nota": "Previstos na proposta orçamentária de 2027.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Magistratura",
    "orgao": "TJM-RS",
    "cargo": "Juiz Militar",
-   "nota": "Comissão de estudos criada em 22/10/2026."
+   "nota": "Comissão de estudos criada em 22/10/2026.",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
   },
   {
    "carreira": "Magistratura",
@@ -359,31 +392,36 @@
    "carreira": "Defensoria",
    "orgao": "DPU",
    "cargo": "Defensor Público Federal",
-   "nota": "Banca Cebraspe (dispensa homologada em 17/12/2026)."
+   "nota": "Banca Cebraspe (dispensa homologada em 17/12/2026).",
+   "fonte": "https://blog.grancursosonline.com.br/concursos-juridicos/"
   },
   {
    "carreira": "Defensoria",
    "orgao": "DPE-TO, DPE-GO, DPE-RO e DPE-PR",
    "cargo": "Defensor Público",
-   "nota": "Regulamentos publicados; sem edital."
+   "nota": "Regulamentos publicados; sem edital.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Ministério Público",
    "orgao": "MPRJ",
    "cargo": "Promotor de Justiça Substituto",
-   "nota": "Regulamento publicado; edital previsto para o 1º bimestre de 2027."
+   "nota": "Regulamento publicado; edital previsto para o 1º bimestre de 2027.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Ministério Público",
    "orgao": "MPAP",
    "cargo": "Promotor de Justiça Substituto",
-   "nota": "FCC contratada."
+   "nota": "FCC contratada.",
+   "fonte": "https://mp365.com.br/concursos"
   },
   {
    "carreira": "Ministério Público",
    "orgao": "MPSP",
    "cargo": "Promotor de Justiça Substituto",
-   "nota": "Contratando banca; 95 vagas."
+   "nota": "Contratando banca; 95 vagas.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Ministério Público",
@@ -395,31 +433,36 @@
    "carreira": "Ministério Público",
    "orgao": "MPF",
    "cargo": "Procurador da República",
-   "nota": "Preparação do próximo concurso regulamentada em dezembro de 2026."
+   "nota": "Preparação do próximo concurso regulamentada em dezembro de 2026.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "PGE-RS",
    "cargo": "Procurador do Estado",
-   "nota": "Fundatec contratada em 16/12/2026; edital ainda não localizado."
+   "nota": "Fundatec contratada em 16/12/2026; edital ainda não localizado.",
+   "fonte": "https://blog.grancursosonline.com.br/concursos-juridicos/"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "PGE-MA",
    "cargo": "Procurador do Estado",
-   "nota": "Banca FCC; publicação liberada pela Justiça em 18/12/2026; 10 vagas + 50 de cadastro."
+   "nota": "Banca FCC; publicação liberada pela Justiça em 18/12/2026; 10 vagas + 50 de cadastro.",
+   "fonte": "https://blog.grancursosonline.com.br/concursos-juridicos/"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "PGE-AM",
    "cargo": "Procurador do Estado",
-   "nota": "Autorizado; sem banca."
+   "nota": "Autorizado; sem banca.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "PGE-AP",
    "cargo": "Procurador do Estado",
-   "nota": "Regulamento publicado; sem banca."
+   "nota": "Regulamento publicado; sem banca.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Procuradoria",
@@ -431,13 +474,15 @@
    "carreira": "Procuradoria",
    "orgao": "Palmas/TO",
    "cargo": "Procurador Municipal",
-   "nota": "Banca FCC."
+   "nota": "Banca FCC.",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Belém/PA",
    "cargo": "Procurador Municipal",
-   "nota": "Comissão formada."
+   "nota": "Comissão formada.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Procuradoria",
@@ -449,19 +494,22 @@
    "carreira": "Procuradoria",
    "orgao": "Câmara de Mogi das Cruzes/SP",
    "cargo": "Procurador Legislativo",
-   "nota": "Banca Vunesp."
+   "nota": "Banca Vunesp.",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Câmara de Guarulhos/SP",
    "cargo": "Procurador Legislativo",
-   "nota": "Previsto."
+   "nota": "Previsto.",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
   },
   {
    "carreira": "Procuradoria",
    "orgao": "Câmara de Taboão da Serra/SP",
    "cargo": "Procurador Legislativo",
-   "nota": "Banca em contratação."
+   "nota": "Banca em contratação.",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
   },
   {
    "carreira": "Procuradoria",
@@ -503,7 +551,8 @@
    "carreira": "Procuradoria",
    "orgao": "Belo Horizonte/MG",
    "cargo": "Procurador Municipal",
-   "nota": "Comissão formada."
+   "nota": "Comissão formada.",
+   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/"
   },
   {
    "carreira": "Procuradoria",
@@ -521,7 +570,8 @@
    "carreira": "Procuradoria",
    "orgao": "AGU, PGF, PGFN e BACEN (unificado)",
    "cargo": "Advogado da União e Procuradores Federais",
-   "nota": "Contrato com o Cebraspe formalizado; 170 vagas; sem edital; exige o Exame Nacional da Advocacia Pública."
+   "nota": "Contrato com o Cebraspe formalizado; 170 vagas; sem edital; exige o Exame Nacional da Advocacia Pública.",
+   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
   },
   {
    "carreira": "Procuradoria",
