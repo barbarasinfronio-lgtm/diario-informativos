@@ -14,7 +14,7 @@
     { id: "prova", titulo: "📝 Inscrições encerradas, prova marcada" },
     { id: "previstos", titulo: "🔜 Edital esperado" }
   ];
-  var carreira = "todas";
+  var carreira = "todas", previstosAbertos = false;
 
   function esc(t) {
     return String(t == null ? "" : t).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
@@ -60,6 +60,8 @@
     var vis = todos.filter(function (x) { return carreira === "todas" || x.c.carreira === carreira; });
     var abertas = todos.filter(function (x) { return x.s.grupo === "abertas"; }).length;
     var aberto = caixa.querySelector("details") ? caixa.querySelector("details").open : true;
+    var p = caixa.querySelector(".ca-previstos");
+    if (p) previstosAbertos = p.open;
     caixa.innerHTML = "<details" + (aberto ? " open" : "") + "><summary><b>📣 Concursos abertos e a caminho</b>" +
       (abertas ? ' <span class="ca-aviso">' + abertas + " com inscrições abertas</span>" : "") + "</summary>" +
       '<div class="ca-filtros">' + ["todas"].concat(carreiras).map(function (k) {
@@ -67,9 +69,13 @@
       }).join("") + "</div>" +
       GRUPOS.map(function (g) {
         var l = vis.filter(function (x) { return x.s.grupo === g.id; }).sort(function (a, b) { return a.s.ordem < b.s.ordem ? -1 : 1; });
-        return l.length ? "<h3>" + g.titulo + "</h3><ul>" + l.map(cartao).join("") + "</ul>" : "";
+        if (!l.length) return "";
+        var lista = "<ul>" + l.map(cartao).join("") + "</ul>";
+        // os ainda sem edital são muitos: ficam recolhidos
+        return g.id !== "previstos" ? "<h3>" + g.titulo + "</h3>" + lista
+          : '<details class="ca-previstos"' + (previstosAbertos ? " open" : "") + "><summary><b>" + g.titulo + " (" + l.length + ")</b></summary>" + lista + "</details>";
       }).join("") +
-      '<p class="ca-rodape">Datas levantadas em ' + esc(br(dados.conferidoEm)) + ", principalmente em portais de cursos. Confira sempre no edital e no site da banca antes de se inscrever.</p></details>";
+      '<p class="ca-rodape">Datas levantadas em ' + esc(br(dados.conferidoEm)) + ", a partir de buscas em fontes públicas (parte delas, portais de cursos). Confira sempre no edital e no site da banca antes de se inscrever.</p></details>";
   }
 
   fetch(DADOS, { cache: "no-cache" })
@@ -80,7 +86,7 @@
       var st = document.createElement("style");
       st.textContent =
         "#concursos-abertos{margin:0 0 18px;padding:14px 16px;border:1px solid var(--surface-line,#cbd5e1);border-radius:var(--radius,12px);background:var(--surface,#fff);color:var(--ink,#1c2130);font-size:calc(14px * var(--fs-scale,1))}" +
-        "#concursos-abertos summary{cursor:pointer}#concursos-abertos h3{margin:14px 0 6px;font-size:1em}" +
+        "#concursos-abertos summary{cursor:pointer}#concursos-abertos .ca-previstos{margin-top:14px}#concursos-abertos h3{margin:14px 0 6px;font-size:1em}" +
         "#concursos-abertos ul{list-style:none;margin:0;padding:0}#concursos-abertos .ca-item{padding:8px 0;border-top:1px solid var(--surface-line,#e2e8f0)}" +
         "#concursos-abertos .ca-det,#concursos-abertos .ca-nota,#concursos-abertos .ca-rodape{font-size:.9em;color:var(--ink-soft,#5a6270);margin-top:2px}" +
         "#concursos-abertos .ca-aviso{display:inline-block;font-size:.85em;font-weight:700;padding:1px 8px;border-radius:999px;border:1px solid currentColor;color:var(--accent,#2f6fd6)}" +

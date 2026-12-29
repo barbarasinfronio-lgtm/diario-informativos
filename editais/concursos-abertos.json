@@ -1,5 +1,5 @@
 {
- "conferidoEm": "2026-12-29",
+ "conferidoEm": "2026-12-28",
  "concursos": [
   {
    "carreira": "Defensoria",
@@ -90,73 +90,11 @@
   },
   {
    "carreira": "Procuradoria",
-   "orgao": "AGU",
-   "cargo": "Advogado da União, Procurador da Fazenda Nacional, Procurador Federal e do Banco Central",
-   "banca": "Cebraspe",
-   "vagas": "170",
-   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/",
-   "nota": "Banca contratada; o edital pode sair a qualquer momento."
-  },
-  {
-   "carreira": "Procuradoria",
-   "orgao": "PGE-MA",
-   "cargo": "Procurador do Estado",
-   "banca": "FCC",
-   "vagas": "10 + cadastro de reserva",
-   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
-  },
-  {
-   "carreira": "Procuradoria",
-   "orgao": "PGE-RS",
-   "cargo": "Procurador do Estado",
-   "banca": "Fundatec",
-   "fonte": "https://blog.grancursosonline.com.br/concursos-juridicos/"
-  },
-  {
-   "carreira": "Procuradoria",
-   "orgao": "PGM Palmas",
-   "cargo": "Procurador do Município",
-   "banca": "FCC",
-   "vagas": "5",
-   "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
-  },
-  {
-   "carreira": "Procuradoria",
    "orgao": "MPC-MA",
    "cargo": "Procurador de Contas",
    "banca": "Cebraspe",
    "vagas": "1",
    "fonte": "https://cj.estrategia.com/portal/concursos-juridicos-2027/"
-  },
-  {
-   "carreira": "Defensoria",
-   "orgao": "DPU",
-   "cargo": "Defensor Público Federal",
-   "banca": "Cebraspe",
-   "fonte": "https://blog.grancursosonline.com.br/concursos-juridicos/",
-   "nota": "As fontes divergem sobre a contratação da banca."
-  },
-  {
-   "carreira": "Ministério Público",
-   "orgao": "MP-AP",
-   "cargo": "Promotor de Justiça Substituto",
-   "banca": "FCC",
-   "vagas": "5 + cadastro de reserva",
-   "fonte": "https://mp365.com.br/concursos"
-  },
-  {
-   "carreira": "Ministério Público",
-   "orgao": "MP-RJ",
-   "cargo": "Promotor de Justiça Substituto",
-   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/",
-   "nota": "Edital previsto para o 1º bimestre de 2027."
-  },
-  {
-   "carreira": "Magistratura",
-   "orgao": "TJDFT",
-   "cargo": "Juiz de Direito Substituto",
-   "fonte": "https://blog.mege.com.br/concursos-juridicos-2027-panorama-editais/",
-   "nota": "Comissão formada; edital sem data."
   },
   {
    "carreira": "Delegado",
@@ -165,6 +103,431 @@
    "banca": "Cesgranrio",
    "vagas": "85",
    "fonte": "https://blog.grancursosonline.com.br/concursos-juridicos/"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Câmara de Guarujá/SP",
+   "cargo": "Procurador Legislativo",
+   "inscricaoFim": "2027-01-04",
+   "prova": "2027-03-07"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Câmara de Sertãozinho/SP",
+   "cargo": "Procurador Legislativo",
+   "inscricaoFim": "2027-02-04",
+   "prova": "2027-03-21"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Jandira/SP",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-04",
+   "prova": "2027-02-21"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Pirangi/SP",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-04",
+   "prova": "2027-01-17"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Birigui/SP",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-07",
+   "prova": "2027-02-14"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Duartina/SP",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-08",
+   "prova": "2027-01-31"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Itu/SP",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-02-15",
+   "prova": "2027-03-21"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Santa Luzia/MG",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-15",
+   "prova": "2027-03-14"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Lagoa Santa/MG",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-18",
+   "prova": "2027-02-21"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Pinhais/PR",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-07",
+   "prova": "2027-01-24"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "São Jorge do Ivaí/PR",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-10",
+   "prova": "2027-02-14"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Chapecó/SC",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-07",
+   "prova": "2027-02-14"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Saudades/SC",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-12",
+   "prova": "2027-01-31"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Santana da Boa Vista/RS",
+   "cargo": "Procurador Municipal",
+   "inscricaoFim": "2027-01-10",
+   "prova": "2027-01-31"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Câmara de Pinhão/PR",
+   "cargo": "Advogado (cadastro de reserva)",
+   "inscricaoFim": "2026-12-28",
+   "prova": "2027-01-17"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Câmara de Paranaguá/PR",
+   "cargo": "Advogado",
+   "inscricaoFim": "2027-01-06",
+   "prova": "2027-01-31",
+   "nota": "Uma fonte indica a prova em 14/02/2027."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Câmara de Bom Jesus dos Perdões/SP",
+   "cargo": "Advogado Legislativo",
+   "inscricaoInicio": "2027-01-11",
+   "inscricaoFim": "2027-01-31",
+   "prova": "2027-02-21"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Luislândia/MG",
+   "cargo": "Advogado",
+   "inscricaoFim": "2027-01-06",
+   "prova": "2027-01-31"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Major Gercino/SC",
+   "cargo": "Advogado",
+   "inscricaoFim": "2027-01-07",
+   "prova": "2027-01-31"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Paiçandu/PR",
+   "cargo": "Advogado",
+   "inscricaoFim": "2027-01-08",
+   "prova": "2027-01-24",
+   "nota": "Prova prática em 28/02/2027."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Vitória Brasil/SP",
+   "cargo": "Procurador Jurídico",
+   "inscricaoFim": "2027-01-14",
+   "prova": "2027-01-31",
+   "nota": "Prazo de inscrição a confirmar."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Sede Nova/RS",
+   "cargo": "Procurador Jurídico",
+   "inscricaoFim": "2027-01-18",
+   "prova": "2027-02-28",
+   "nota": "Inscrições prorrogadas."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Patis/MG",
+   "cargo": "Advogado",
+   "inscricaoFim": "2027-01-15",
+   "prova": "2027-01-31"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Balneário Rincão/SC",
+   "cargo": "Advogado",
+   "inscricaoFim": "2027-01-20",
+   "prova": "2027-02-13"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Jesuítas/PR",
+   "cargo": "Advogado",
+   "inscricaoFim": "2027-02-03",
+   "prova": "2027-02-28"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "São José dos Pinhais/PR",
+   "cargo": "Advogado",
+   "inscricaoFim": "2027-02-11",
+   "prova": "2027-04-04"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Cambuí/MG",
+   "cargo": "Advogado",
+   "inscricaoInicio": "2027-02-04",
+   "inscricaoFim": "2027-03-08",
+   "prova": "2027-04-18"
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Caparaó/MG",
+   "cargo": "Advogado",
+   "inscricaoInicio": "2027-02-22",
+   "inscricaoFim": "2027-03-23",
+   "nota": "Data da prova não informada."
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "TJCE",
+   "cargo": "Juiz Substituto",
+   "nota": "Novo concurso autorizado em 03/12/2026; comissão formada."
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "TJDFT",
+   "cargo": "Juiz de Direito Substituto",
+   "nota": "Autorizado; banca Cebraspe; 20 vagas."
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "TJAC",
+   "cargo": "Juiz Substituto",
+   "nota": "Regulamento publicado."
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "TJRR",
+   "cargo": "Juiz Substituto",
+   "nota": "Comissão formada."
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "TJPB",
+   "cargo": "Juiz Substituto",
+   "nota": "Aguarda definição da banca."
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "TRF1, TRF3, TRF4 e TRF6",
+   "cargo": "Juiz Federal Substituto",
+   "nota": "Previstos na proposta orçamentária de 2027."
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "TJM-RS",
+   "cargo": "Juiz Militar",
+   "nota": "Comissão de estudos criada em 22/10/2026."
+  },
+  {
+   "carreira": "Magistratura",
+   "orgao": "ENAM 7ª edição (2027.1)",
+   "cargo": "Exame Nacional da Magistratura",
+   "nota": "Sem edital; projeção não oficial: janeiro a março de 2027."
+  },
+  {
+   "carreira": "Defensoria",
+   "orgao": "DPU",
+   "cargo": "Defensor Público Federal",
+   "nota": "Banca Cebraspe (dispensa homologada em 17/12/2026)."
+  },
+  {
+   "carreira": "Defensoria",
+   "orgao": "DPE-TO, DPE-GO, DPE-RO e DPE-PR",
+   "cargo": "Defensor Público",
+   "nota": "Regulamentos publicados; sem edital."
+  },
+  {
+   "carreira": "Ministério Público",
+   "orgao": "MPRJ",
+   "cargo": "Promotor de Justiça Substituto",
+   "nota": "Regulamento publicado; edital previsto para o 1º bimestre de 2027."
+  },
+  {
+   "carreira": "Ministério Público",
+   "orgao": "MPAP",
+   "cargo": "Promotor de Justiça Substituto",
+   "nota": "FCC contratada."
+  },
+  {
+   "carreira": "Ministério Público",
+   "orgao": "MPSP",
+   "cargo": "Promotor de Justiça Substituto",
+   "nota": "Contratando banca; 95 vagas."
+  },
+  {
+   "carreira": "Ministério Público",
+   "orgao": "MPPB, MPPE e MPBA",
+   "cargo": "Promotor de Justiça",
+   "nota": "Previstos ou anunciados; sem edital."
+  },
+  {
+   "carreira": "Ministério Público",
+   "orgao": "MPF",
+   "cargo": "Procurador da República",
+   "nota": "Preparação do próximo concurso regulamentada em dezembro de 2026."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "PGE-RS",
+   "cargo": "Procurador do Estado",
+   "nota": "Fundatec contratada em 16/12/2026; edital ainda não localizado."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "PGE-MA",
+   "cargo": "Procurador do Estado",
+   "nota": "Banca FCC; publicação liberada pela Justiça em 18/12/2026; 10 vagas + 50 de cadastro."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "PGE-AM",
+   "cargo": "Procurador do Estado",
+   "nota": "Autorizado; sem banca."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "PGE-AP",
+   "cargo": "Procurador do Estado",
+   "nota": "Regulamento publicado; sem banca."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "PGE-PR",
+   "cargo": "Procurador do Estado",
+   "nota": "Previsto, sem data."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Palmas/TO",
+   "cargo": "Procurador Municipal",
+   "nota": "Banca FCC."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Belém/PA",
+   "cargo": "Procurador Municipal",
+   "nota": "Comissão formada."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Câmara de São Paulo/SP",
+   "cargo": "Procurador Legislativo",
+   "nota": "Banca FGV."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Câmara de Mogi das Cruzes/SP",
+   "cargo": "Procurador Legislativo",
+   "nota": "Banca Vunesp."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Câmara de Guarulhos/SP",
+   "cargo": "Procurador Legislativo",
+   "nota": "Previsto."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Câmara de Taboão da Serra/SP",
+   "cargo": "Procurador Legislativo",
+   "nota": "Banca em contratação."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Câmara de Florianópolis/SC",
+   "cargo": "Procurador Legislativo",
+   "nota": "Contratação do Instituto Avalia autorizada; 29 vagas no total (todos os cargos)."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Bauru/SP",
+   "cargo": "Procurador Municipal",
+   "nota": "Banca Vunesp; edital de procurador ainda não publicado."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Jaú/SP",
+   "cargo": "Procurador Municipal",
+   "nota": "Banca RBO."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "São Roque/SP",
+   "cargo": "Procurador Municipal",
+   "nota": "Banca ABCP."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Ribeirão Preto/SP",
+   "cargo": "Procurador Municipal",
+   "nota": "Comissão definida."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Santos/SP",
+   "cargo": "Procurador Municipal",
+   "nota": "Autorizado."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Belo Horizonte/MG",
+   "cargo": "Procurador Municipal",
+   "nota": "Comissão formada."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Joinville/SC",
+   "cargo": "Procurador Municipal",
+   "nota": "Banca Instituto AOCP."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "Guaíba/RS",
+   "cargo": "Procurador Municipal",
+   "nota": "Banca em contratação."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "AGU, PGF, PGFN e BACEN (unificado)",
+   "cargo": "Advogado da União e Procuradores Federais",
+   "nota": "Contrato com o Cebraspe formalizado; 170 vagas; sem edital; exige o Exame Nacional da Advocacia Pública."
+  },
+  {
+   "carreira": "Procuradoria",
+   "orgao": "ENAP — Exame Nacional da Advocacia Pública (1ª edição)",
+   "cargo": "Exame de habilitação",
+   "nota": "Banca Cebraspe; 80 questões; sem data de edital ou prova."
   }
  ]
 }
