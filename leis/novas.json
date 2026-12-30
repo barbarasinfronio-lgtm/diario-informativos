@@ -1,8 +1,74 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
  "ignoradas": 51,
  "leis": [
+  {
+   "chave": "lei-15621-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.621/2026",
+   "pedido": "Lei 15.621/2026",
+   "data": "2026-12-29",
+   "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association (FIFA) 2027 na República Federativa do Brasil.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15621.htm",
+   "noAcervo": false,
+   "visto": "2026-12-30"
+  },
+  {
+   "chave": "lei-15620-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.620/2026",
+   "pedido": "Lei 15.620/2026",
+   "data": "2026-12-29",
+   "ementa": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para estabelecer prioridade, no acesso ao Programa Minha Casa, Minha Vida, às famílias que tenham criança ou adolescente com câncer.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15620.htm",
+   "noAcervo": false,
+   "visto": "2026-12-30"
+  },
+  {
+   "chave": "lei-15619-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.619/2026",
+   "pedido": "Lei 15.619/2026",
+   "data": "2026-12-29",
+   "ementa": "Altera as Leis nºs 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), e 13.812, de 16 de março de 2019, para estabelecer a obrigatoriedade de alerta imediato em caso de desaparecimento de criança, de adolescente, de pessoa idosa e de pessoa com deficiência, denominado Alerta Pri.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm",
+   "noAcervo": false,
+   "visto": "2026-12-30"
+  },
+  {
+   "chave": "lei-15618-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.618/2026",
+   "pedido": "Lei 15.618/2026",
+   "data": "2026-12-29",
+   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os padrões de segurança e de saúde dos motoristas profissionais em relação às características construtivas e técnicas dos veículos por eles conduzidos.",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15618.htm",
+   "noAcervo": false,
+   "visto": "2026-12-30"
+  },
+  {
+   "chave": "lei-15617-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.617/2026",
+   "pedido": "Lei 15.617/2026",
+   "data": "2026-12-29",
+   "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador (FAT) repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES).",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15617.htm",
+   "noAcervo": false,
+   "visto": "2026-12-30"
+  },
+  {
+   "chave": "lei-15616-2026",
+   "tipo": "LEI",
+   "numero": "Lei nº 15.616/2026",
+   "pedido": "Lei 15.616/2026",
+   "data": "2026-12-29",
+   "ementa": "Dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine).",
+   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm",
+   "noAcervo": false,
+   "visto": "2026-12-30"
+  },
   {
    "chave": "lei-15615-2026",
    "tipo": "LEI",
