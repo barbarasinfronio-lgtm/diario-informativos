@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30",
+ "atualizado": "2027-01-01",
  "fonte": "API de dados abertos do Senado Federal (+ Planalto, quando sondado)",
  "ignoradas": 51,
  "leis": [
@@ -902,39 +902,6 @@
    "data": "2026-09-03",
    "ementa": "Institui o Programa de Desenvolvimento da Indústria de Fertilizantes (Profert); e dá outras providências.",
    "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15496.htm",
-   "noAcervo": false,
-   "visto": "2026-10-21"
-  },
-  {
-   "chave": "lei-15494-2026",
-   "tipo": "LEI",
-   "numero": "Lei nº 15.494/2026",
-   "pedido": "Lei 15.494/2026",
-   "data": "2026-09-02",
-   "ementa": "Altera a Lei nº 14.747, de 5 de dezembro de 2023, para prever a criação de protocolos de atendimento para urgências cardiovasculares no âmbito do Sistema Único de Saúde (SUS), incluídas medidas trombolíticas em Unidade de Pronto Atendimento (UPA).",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15494.htm",
-   "noAcervo": false,
-   "visto": "2026-10-21"
-  },
-  {
-   "chave": "lei-15493-2026",
-   "tipo": "LEI",
-   "numero": "Lei nº 15.493/2026",
-   "pedido": "Lei 15.493/2026",
-   "data": "2026-09-02",
-   "ementa": "Dispõe sobre ações para avaliação médica completa e periódica da saúde da mulher no âmbito do Sistema Único de Saúde (SUS) e sobre a conscientização acerca da importância da prevenção de doenças e de agravos à saúde.",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15493.htm",
-   "noAcervo": false,
-   "visto": "2026-10-21"
-  },
-  {
-   "chave": "lei-15492-2026",
-   "tipo": "LEI",
-   "numero": "Lei nº 15.492/2026",
-   "pedido": "Lei 15.492/2026",
-   "data": "2026-09-02",
-   "ementa": "Institui a Política Nacional de Proteção dos Direitos da Pessoa com Síndrome de Tourette.",
-   "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15492.htm",
    "noAcervo": false,
    "visto": "2026-10-21"
   }
