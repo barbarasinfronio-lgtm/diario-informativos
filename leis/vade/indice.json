@@ -1100,7 +1100,7 @@
   "nome": "Lei de Mediação"
  },
  "ato2015-2018-2015-lei-l13146": {
-  "dispositivos": 63,
+  "dispositivos": 64,
   "nome": "Estatuto da Pessoa com Deficiência (LBI)"
  },
  "ato2015-2018-2015-lei-l13172": {
@@ -1368,7 +1368,7 @@
   "nome": "Regulamenta o Cadastro Positivo"
  },
  "ato2019-2022-2019-lei-l13812": {
-  "dispositivos": 8,
+  "dispositivos": 9,
   "nome": "Política Nacional de Busca de Pessoas Desaparecidas"
  },
  "ato2019-2022-2019-lei-l13819": {
@@ -1540,7 +1540,7 @@
   "nome": "Programa Sinal Vermelho contra a violência doméstica; tipifica a violência psicológica contra a mulher"
  },
  "ato2019-2022-2021-lei-l14192": {
-  "dispositivos": 4,
+  "dispositivos": 5,
   "nome": "Combate à violência política contra a mulher"
  },
  "ato2019-2022-2021-lei-l14193": {
@@ -3708,7 +3708,7 @@
   "nome": "Resolução CNJ nº 389/2021"
  },
  "cnj-3914": {
-  "dispositivos": 3,
+  "dispositivos": 4,
   "nome": "Resolução CNJ nº 390/2021"
  },
  "cnj-3949": {
@@ -5044,7 +5044,7 @@
   "nome": "Instrução Normativa CNJ nº 36/2026"
  },
  "cnj-6410": {
-  "dispositivos": 4,
+  "dispositivos": 5,
   "nome": "Resolução CNJ nº 655/2025"
  },
  "cnj-6473": {
@@ -5116,7 +5116,7 @@
   "nome": "Instrução Normativa CNJ nº 111/2026"
  },
  "cnj-6824": {
-  "dispositivos": 2,
+  "dispositivos": 4,
   "nome": "Instrução Normativa CNJ nº 112/2026"
  },
  "cnj-6863": {
@@ -5192,7 +5192,7 @@
   "nome": "Provimento CNJ nº 255/2026"
  },
  "cnj-6983": {
-  "dispositivos": 1,
+  "dispositivos": 3,
   "nome": "Resolução CNJ nº 694/2026"
  },
  "cnj-7011": {
@@ -5278,6 +5278,18 @@
  "cnj-7245": {
   "dispositivos": 6,
   "nome": "Resolução CNJ nº 714/2026"
+ },
+ "cnj-7258": {
+  "dispositivos": 2,
+  "nome": "Resolução CNJ nº 716/2026"
+ },
+ "cnj-7261": {
+  "dispositivos": 4,
+  "nome": "Resolução CNJ nº 719/2026"
+ },
+ "cnj-7262": {
+  "dispositivos": 17,
+  "nome": "Resolução CNJ nº 720/2026"
  },
  "cnj-73": {
   "dispositivos": 1,
@@ -6155,6 +6167,14 @@
   "dispositivos": 1,
   "nome": "Resolução CNMP nº 341/2026"
  },
+ "cnmp-resolu-o-342-2026": {
+  "dispositivos": 2,
+  "nome": "Resolução CNMP nº 342/2026"
+ },
+ "cnmp-resolu-o-343-2026": {
+  "dispositivos": 7,
+  "nome": "Resolução CNMP nº 343/2026"
+ },
  "cnmp-resolu-o-35-2009": {
   "dispositivos": 1,
   "nome": "Resolução CNMP nº 35/2009"
@@ -6368,7 +6388,7 @@
   "nome": "Resolução Conjunta CNMP nº 9/2022"
  },
  "constituicao-constituicao": {
-  "dispositivos": 594,
+  "dispositivos": 595,
   "nome": "Constituição Federal"
  },
  "csjt-recomenda-o-1-2020": {
@@ -8556,7 +8576,7 @@
   "nome": "Lei nº 10.701/2003"
  },
  "leis-2003-l10-741": {
-  "dispositivos": 31,
+  "dispositivos": 32,
   "nome": "Estatuto do Idoso"
  },
  "leis-2003-l10-778": {
@@ -9036,7 +9056,7 @@
   "nome": "Processos perante o STJ e o STF (recursos)"
  },
  "leis-l8069": {
-  "dispositivos": 242,
+  "dispositivos": 243,
   "nome": "Estatuto da Criança e do Adolescente"
  },
  "leis-l8072": {
@@ -9576,7 +9596,7 @@
   "nome": "Disciplina o protesto extrajudicial de Certidão de Dívida Ativa como causa de interrupção da prescrição e regula a securitização de créditos públicos inscritos em dívida ativa"
  },
  "leis-lcp-lcp214": {
-  "dispositivos": 648,
+  "dispositivos": 659,
   "nome": "Regulamenta a Reforma Tributária sobre o consumo (IBS, CBS e Imposto Seletivo)"
  },
  "leis-lcp-lcp220": {
