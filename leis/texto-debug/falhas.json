@@ -736,5 +736,19 @@
   "numero": "Lei Estadual (PA) nº 9.260/2021",
   "nome": "Dispõe sobre a transação resolutiva de litígio relativo à cobrança de créditos da Fazenda Pública estadual",
   "motivo": "erro ao abrir: https://antigo.sefa.pa.gov.br/legislacao/interna/lei/lp2021_09260.pdf → sem resposta (timeout)"
+ },
+ "https://leis.alesc.sc.gov.br/ato-normativo/5049/compilado": {
+  "v": 3,
+  "em": "2027-01-02",
+  "numero": "Lei Estadual (SC) nº 3.938/1966",
+  "nome": "Código Tributário do Estado de Santa Catarina",
+  "motivo": "abre outra norma (\"LEI N. 3,926, DE 26 DE DEZEMBRO DE 1966\")"
+ },
+ "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:lei.ordinaria:2002-12-18;7850/gerar-pdf-redacao?tipoTexto=compilado": {
+  "v": 3,
+  "em": "2027-01-02",
+  "numero": "Lei Estadual (MT) nº 7.850/2002",
+  "nome": "Dispõe sobre o Imposto sobre Transmissão Causa Mortis e Doação (ITCD) no Estado de Mato Grosso",
+  "motivo": "erro ao abrir: sem resposta ([Errno 60] Operation timed out)"
  }
 }
